@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tyo Kafka Juwono — Engineering Lab &amp; Project Showcase</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: system-ui, -apple-system, sans-serif; }
+        .grid-bg {
+            background-color: #ffffff;
+            background-image: 
+                radial-gradient(rgba(16, 185, 129, 0.16) 1.2px, transparent 1.2px),
+                linear-gradient(to bottom, #ecfdf5 0%, #ffffff 100%);
+            background-size: 24px 24px, 100% 100%;
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-800 antialiased selection:bg-emerald-300 selection:text-slate-900">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-50 border-b border-emerald-200/80 bg-white/90 backdrop-blur">
+        <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+            <a href="#" class="flex items-center gap-2 text-lg font-extrabold tracking-tight text-slate-900">
+                <span class="inline-block h-2.5 w-2.5 rounded-full bg-emerald-500"></span>
+                TYO<span class="text-emerald-600">.LAB</span>
+            </a>
+            <nav class="hidden gap-7 text-sm font-medium text-slate-600 md:flex">
+                <a href="#featured-build" class="hover:text-emerald-600 transition">Sistem Unggulan</a>
+                <a href="#eksperimen" class="hover:text-emerald-600 transition">Eksperimen &amp; Hardware</a>
+                <a href="#metodologi" class="hover:text-emerald-600 transition">Cara Kerja</a>
+                <a href="#kontak" class="hover:text-emerald-600 transition">Diskusi</a>
+            </nav>
+            <a href="#kontak"
+               class="rounded-lg bg-emerald-400 px-4 py-2 text-sm font-bold text-slate-950 shadow-sm hover:bg-emerald-500 transition">
+                Hubungi Saya
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="grid-bg border-b border-emerald-200/70">
+        <div class="mx-auto max-w-6xl px-6 py-20 md:py-28">
+            <div class="inline-flex items-center gap-2 rounded-full border border-emerald-300 bg-emerald-100/80 px-3.5 py-1 text-xs font-semibold text-emerald-900 mb-6">
+                <span class="h-2 w-2 rounded-full bg-emerald-500 animate-ping"></span>
+                Computer Vision • Embedded &amp; Analog Hardware • Signal Processing
+            </div>
+            <h1 class="max-w-4xl text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl lg:text-6xl leading-tight">
+                Membangun Sistem yang <span class="text-emerald-600 underline decoration-emerald-300 decoration-4 underline-offset-4">Melihat, Mengukur,</span> dan <span class="text-emerald-600">Bekerja Nyata.</span>
+            </h1>
+            <p class="mt-6 max-w-3xl text-lg leading-relaxed text-slate-600">
+                Halo, saya <strong class="text-slate-900">Tyo Kafka Juwono</strong>. Saya tidak sekadar menjalankan kode atau simulasi, saya membedah rumus matematisnya, merancang perangkat kerasnya, dan menguji akurasinya langsung di dunia fisik. Mulai dari pelacakan koordinat spasial 3D multi-kamera hingga fabrikasi PCB rangkaian pengondisi sinyal.
+            </p>
+
+            <div class="mt-9 flex flex-wrap gap-4">
+                <a href="#featured-build" class="rounded-lg bg-emerald-400 px-6 py-3 text-sm font-bold text-slate-950 shadow-sm hover:bg-emerald-500 transition">
+                    Lihat Demonstrasi Sistem &darr;
+                </a>
+                <a href="#eksperimen" class="rounded-lg border border-emerald-300 bg-white px-6 py-3 text-sm font-semibold text-slate-800 hover:bg-emerald-50 transition">
+                    Catatan Eksperimen Lainnya
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Engineering Build -->
+    <section id="featured-build" class="mx-auto max-w-6xl px-6 py-20 bg-white">
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Studi Kasus 01 • Sistem Teruji</span>
+                <h2 class="mt-2 text-3xl font-bold text-slate-900">Pelacakan Posisi 3D &amp; Kecepatan Objek Real-Time</h2>
+            </div>
+            <div class="flex gap-2 text-xs font-mono">
+                <span class="rounded-md bg-emerald-100 px-3 py-1 font-bold text-emerald-900">31 FPS Real-Time</span>
+                <span class="rounded-md bg-slate-100 px-3 py-1 font-semibold text-slate-700">Python + OpenCV</span>
+            </div>
+        </div>
+
+        <!-- Foto Demonstrasi Sistem (MiniProject.jpeg) -->
+        <figure class="overflow-hidden rounded-2xl border border-emerald-200 bg-emerald-50/40 p-3 shadow-sm">
+            <img src="MiniProject.jpeg" 
+                 alt="Tangkapan layar sistem Indoor Multi-Camera 3D Object Tracking pada 31 FPS" 
+                 class="w-full rounded-xl object-cover shadow-sm">
+            <figcaption class="px-2 pt-3 pb-1 text-center text-xs font-medium text-slate-600">
+                Pengujian langsung di dalam ruangan: telemetri grafik kecepatan terhadap waktu (kiri) dan estimasi koordinat dunia nyata X, Y, Z secara simultan pada 31 FPS (kanan).
+            </figcaption>
+        </figure>
+
+        <!-- Alur Kerja Sistem (Problem -> Solution -> Output) -->
+        <div class="mt-10 grid gap-6 md:grid-cols-3">
+            <div class="rounded-2xl border border-emerald-200 bg-emerald-50/30 p-6">
+                <div class="text-xs font-bold uppercase tracking-wider text-emerald-700">01. Tantangan Teknis</div>
+                <h3 class="mt-2 text-lg font-bold text-slate-900">Blind Spot &amp; Distorsi Kedalaman</h3>
+                <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                    Satu kamera saja tidak mampu membaca kedalaman jarak (sumbu Z) secara presisi dan rentan kehilangan objek saat terhalang rintangan di dalam ruangan.
+                </p>
+            </div>
+
+            <div class="rounded-2xl border border-emerald-200 bg-emerald-50/30 p-6">
+                <div class="text-xs font-bold uppercase tracking-wider text-emerald-700">02. Arsitektur Solusi</div>
+                <h3 class="mt-2 text-lg font-bold text-slate-900">Triangulasi Multi-Kamera &amp; Filter</h3>
+                <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                    Mengkalibrasi parameter intrinsik &amp; ekstrinsik dua kamera statis, menggabungkan deteksi visual melalui triangulasi 3D, serta meredam <em>noise</em> pembacaan kecepatan menggunakan filter Kalman/EMA.
+                </p>
+            </div>
+
+            <div class="rounded-2xl border border-emerald-200 bg-emerald-50/30 p-6">
+                <div class="text-xs font-bold uppercase tracking-wider text-emerald-700">03. Keluaran Terukur</div>
+                <h3 class="mt-2 text-lg font-bold text-slate-900">Koordinat cm &amp; Log Otomatis</h3>
+                <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                    Sistem menghasilkan posisi <code class="rounded bg-emerald-100 px-1 text-emerald-900">(X, Y, Z)</code> dalam satuan sentimeter, kecepatan aktual (<code class="rounded bg-emerald-100 px-1 text-emerald-900">km/jam</code>), grafik lintasan, dan rekaman data otomatis.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Eksperimen & Hardware Builds -->
+    <section id="eksperimen" class="border-t border-emerald-200/70 bg-emerald-50/60 py-20">
+        <div class="mx-auto max-w-6xl px-6">
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Lab &amp; Prototipe</span>
+            <h2 class="mt-2 text-3xl font-bold text-slate-900">Proyek Rekayasa Lainnya</h2>
+            <p class="mt-2 text-slate-600">Eksplorasi pada visi komputer kuantitatif, perancangan PCB analog, dan analisis sinyal.</p>
+
+            <div class="mt-10 grid gap-8 md:grid-cols-3">
+                <!-- Card 1 -->
+                <article class="flex flex-col justify-between rounded-2xl border border-emerald-200 bg-white p-6 shadow-sm hover:border-emerald-400 transition">
+                    <div>
+                        <div class="flex items-center justify-between text-xs font-bold text-emerald-700">
+                            <span>COMPUTER VISION</span>
+                            <span>#02</span>
+                        </div>
+                        <h3 class="mt-3 text-xl font-bold text-slate-900">Tracking Lintasan Atlet Sepatu Roda</h3>
+                        <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+                            Sistem pelacakan koordinat spasial <code class="text-emerald-800 font-semibold">(Xw, Yw, Zw)</code> pada penanda helm atlet menggunakan multi-kamera statis. Tingkat akurasi spasial divalidasi secara kuantitatif memakai <strong>Mean Absolute Error (MAE)</strong>.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-emerald-100 flex flex-wrap gap-1.5 text-xs text-slate-600">
+                        <span class="rounded bg-emerald-50 border border-emerald-200 px-2 py-0.5">Triangulasi 3D</span>
+                        <span class="rounded bg-emerald-50 border border-emerald-200 px-2 py-0.5">Homography</span>
+                        <span class="rounded bg-emerald-50 border border-emerald-200 px-2 py-0.5">Uji MAE</span>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="flex flex-col justify-between rounded-2xl border border-emerald-200 bg-white p-6 shadow-sm hover:border-emerald-400 transition">
+                    <div>
+                        <div class="flex items-center justify-between text-xs font-bold text-emerald-700">
+                            <span>ANALOG HARDWARE</span>
+                            <span>#03</span>
+                        </div>
+                        <h3 class="mt-3 text-xl font-bold text-slate-900">Fabrikasi PCB Active Band-Pass Filter</h3>
+                        <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+                            Merancang filter aktif berbasis Op-Amp menggunakan komponen standar pasaran, mensimulasikan kurva responsnya di Proteus/LTspice, mencetak serta menyolder papan PCB fisik, lalu memverifikasi sinyalnya di osiloskop.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-emerald-100 flex flex-wrap gap-1.5 text-xs text-slate-600">
+                        <span class="rounded bg-emerald-50 border border-emerald-200 px-2 py-0.5">EAGLE PCB</span>
+                        <span class="rounded bg-emerald-50 border border-emerald-200 px-2 py-0.5">LTspice</span>
+                        <span class="rounded bg-emerald-50 border border-emerald-200 px-2 py-0.5">Osiloskop</span>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="flex flex-col justify-between rounded-2xl border border-emerald-200 bg-white p-6 shadow-sm hover:border-emerald-400 transition">
+                    <div>
+                        <div class="flex items-center justify-between text-xs font-bold text-emerald-700">
+                            <span>SIGNAL PROCESSING</span>
+                            <span>#04</span>
+                        </div>
+                        <h3 class="mt-3 text-xl font-bold text-slate-900">Analisis Harmonik &amp; Pengondisi Sinyal</h3>
+                        <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+                            Ekstraksi spektrum frekuensi sinyal arus menggunakan <strong>Fast Fourier Transform (FFT)</strong> di MATLAB serta perancangan rangkaian <em>Schmitt Trigger</em> dengan kurva histeresis untuk membersihkan sinyal AC yang berderau.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-emerald-100 flex flex-wrap gap-1.5 text-xs text-slate-600">
+                        <span class="rounded bg-emerald-50 border border-emerald-200 px-2 py-0.5">MATLAB FFT</span>
+                        <span class="rounded bg-emerald-50 border border-emerald-200 px-2 py-0.5">Schmitt Trigger</span>
+                        <span class="rounded bg-emerald-50 border border-emerald-200 px-2 py-0.5">Digital Filter</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cara Kerja / Engineering Philosophy -->
+    <section id="metodologi" class="mx-auto max-w-6xl px-6 py-20 bg-white">
+        <div class="rounded-3xl border border-emerald-200 bg-gradient-to-br from-emerald-50 via-white to-emerald-50/70 p-8 md:p-12">
+            <div class="max-w-3xl">
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Prinsip Pengerjaan</span>
+                <h2 class="mt-2 text-3xl font-bold text-slate-900">Bagaimana Saya Menyelesaikan Masalah Teknis</h2>
+                <p class="mt-3 text-slate-600 leading-relaxed">
+                    Setiap proyek selalu dimulai dari pemahaman dasar matematika dan fisika di baliknya sebelum menulis baris kode atau menyolder komponen pertama.
+                </p>
+            </div>
+
+            <div class="mt-10 grid gap-6 sm:grid-cols-3">
+                <div class="border-l-2 border-emerald-400 pl-4">
+                    <h3 class="font-bold text-slate-900">1. Hitung Manual &amp; Verifikasi</h3>
+                    <p class="mt-1.5 text-sm text-slate-600">
+                        Memverifikasi matriks rotasi, transformasi koordinat, maupun fungsi transfer rangkaian secara manual agar hasil komputasi selaras dengan teori.
+                    </p>
+                </div>
+                <div class="border-l-2 border-emerald-400 pl-4">
+                    <h3 class="font-bold text-slate-900">2. Simulasi &amp; Kalibrasi</h3>
+                    <p class="mt-1.5 text-sm text-slate-600">
+                        Menguji batas toleransi sistem melalui simulasi perangkat lunak dan kalibrasi sensor sebelum diterapkan ke kondisi lapangan.
+                    </p>
+                </div>
+                <div class="border-l-2 border-emerald-400 pl-4">
+                    <h3 class="font-bold text-slate-900">3. Pengukuran Lapangan</h3>
+                    <p class="mt-1.5 text-sm text-slate-600">
+                        Melakukan iterasi parameter berdasarkan data pengukuran fisik nyata (osiloskop, penggaris kalibrasi, dan metrik error MAE).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="border-t border-emerald-200 bg-emerald-50/80 py-20">
+        <div class="mx-auto max-w-4xl px-6 text-center">
+            <h2 class="text-3xl font-bold text-slate-900">Punya Proyek atau Tantangan Teknis?</h2>
+            <p class="mx-auto mt-3 max-w-xl text-slate-600">
+                Mari berdiskusi seputar pengembangan sistem <strong class="text-slate-900">Computer Vision</strong>, <strong class="text-slate-900">Otomasi</strong>, atau <strong class="text-slate-900">Perancangan Elektronika</strong>.
+            </p>
+            <div class="mt-8 flex flex-wrap justify-center gap-4">
+                <a href="mailto:tyokafka@example.com"
+                   class="rounded-lg bg-emerald-400 px-6 py-3 text-sm font-bold text-slate-950 shadow-sm hover:bg-emerald-500 transition">
+                    Kirim Email
+                </a>
+                <a href="https://www.linkedin.com/in/tyo-kafka-juwono-520586324/" target="_blank" rel="noopener"
+                   class="rounded-lg border border-emerald-300 bg-white px-6 py-3 text-sm font-semibold text-slate-800 hover:bg-emerald-50 transition">
+                    Lihat Profil LinkedIn &rarr;
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-emerald-200 bg-white py-8 text-center text-xs text-slate-500">
+        &copy; 2026 Tyo Kafka Juwono • Surabaya, Indonesia.
+    </footer>
+
+</body>
+</html>
